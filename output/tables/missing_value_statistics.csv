@@ -1,0 +1,341 @@
+Commodity,Province,Missing_Count,Total_Rows,Missing_Pct
+Shallot,Aceh,80,2280,3.51
+Shallot,Sumatera Utara,73,2280,3.2
+Shallot,Sumatera Barat,95,2280,4.17
+Shallot,Riau,84,2280,3.68
+Shallot,Kepulauan Riau,89,2280,3.9
+Shallot,Jambi,94,2280,4.12
+Shallot,Bengkulu,92,2280,4.04
+Shallot,Sumatera Selatan,93,2280,4.08
+Shallot,Kepulauan Bangka Belitung,90,2280,3.95
+Shallot,Lampung,81,2280,3.55
+Shallot,Banten,83,2280,3.64
+Shallot,Jawa Barat,78,2280,3.42
+Shallot,DKI Jakarta,92,2280,4.04
+Shallot,Jawa Tengah,52,2280,2.28
+Shallot,DI Yogyakarta,77,2280,3.38
+Shallot,Jawa Timur,70,2280,3.07
+Shallot,Bali,91,2280,3.99
+Shallot,Nusa Tenggara Barat,83,2280,3.64
+Shallot,Nusa Tenggara Timur,88,2280,3.86
+Shallot,Kalimantan Barat,95,2280,4.17
+Shallot,Kalimantan Selatan,83,2280,3.64
+Shallot,Kalimantan Tengah,103,2280,4.52
+Shallot,Kalimantan Timur,84,2280,3.68
+Shallot,Kalimantan Utara,106,2280,4.65
+Shallot,Gorontalo,77,2280,3.38
+Shallot,Sulawesi Selatan,87,2280,3.82
+Shallot,Sulawesi Tenggara,80,2280,3.51
+Shallot,Sulawesi Tengah,89,2280,3.9
+Shallot,Sulawesi Utara,91,2280,3.99
+Shallot,Sulawesi Barat,79,2280,3.46
+Shallot,Maluku,104,2280,4.56
+Shallot,Maluku Utara,104,2280,4.56
+Shallot,Papua,56,2280,2.46
+Shallot,Papua Barat,67,2280,2.94
+Garlic,Aceh,80,2280,3.51
+Garlic,Sumatera Utara,73,2280,3.2
+Garlic,Sumatera Barat,95,2280,4.17
+Garlic,Riau,84,2280,3.68
+Garlic,Kepulauan Riau,89,2280,3.9
+Garlic,Jambi,94,2280,4.12
+Garlic,Bengkulu,92,2280,4.04
+Garlic,Sumatera Selatan,93,2280,4.08
+Garlic,Kepulauan Bangka Belitung,90,2280,3.95
+Garlic,Lampung,81,2280,3.55
+Garlic,Banten,83,2280,3.64
+Garlic,Jawa Barat,78,2280,3.42
+Garlic,DKI Jakarta,92,2280,4.04
+Garlic,Jawa Tengah,52,2280,2.28
+Garlic,DI Yogyakarta,77,2280,3.38
+Garlic,Jawa Timur,70,2280,3.07
+Garlic,Bali,91,2280,3.99
+Garlic,Nusa Tenggara Barat,83,2280,3.64
+Garlic,Nusa Tenggara Timur,88,2280,3.86
+Garlic,Kalimantan Barat,95,2280,4.17
+Garlic,Kalimantan Selatan,83,2280,3.64
+Garlic,Kalimantan Tengah,103,2280,4.52
+Garlic,Kalimantan Timur,84,2280,3.68
+Garlic,Kalimantan Utara,106,2280,4.65
+Garlic,Gorontalo,77,2280,3.38
+Garlic,Sulawesi Selatan,87,2280,3.82
+Garlic,Sulawesi Tenggara,80,2280,3.51
+Garlic,Sulawesi Tengah,89,2280,3.9
+Garlic,Sulawesi Utara,91,2280,3.99
+Garlic,Sulawesi Barat,79,2280,3.46
+Garlic,Maluku,104,2280,4.56
+Garlic,Maluku Utara,104,2280,4.56
+Garlic,Papua,56,2280,2.46
+Garlic,Papua Barat,67,2280,2.94
+Rice,Aceh,80,2280,3.51
+Rice,Sumatera Utara,73,2280,3.2
+Rice,Sumatera Barat,95,2280,4.17
+Rice,Riau,84,2280,3.68
+Rice,Kepulauan Riau,89,2280,3.9
+Rice,Jambi,94,2280,4.12
+Rice,Bengkulu,92,2280,4.04
+Rice,Sumatera Selatan,93,2280,4.08
+Rice,Kepulauan Bangka Belitung,90,2280,3.95
+Rice,Lampung,81,2280,3.55
+Rice,Banten,83,2280,3.64
+Rice,Jawa Barat,78,2280,3.42
+Rice,DKI Jakarta,92,2280,4.04
+Rice,Jawa Tengah,52,2280,2.28
+Rice,DI Yogyakarta,77,2280,3.38
+Rice,Jawa Timur,70,2280,3.07
+Rice,Bali,91,2280,3.99
+Rice,Nusa Tenggara Barat,83,2280,3.64
+Rice,Nusa Tenggara Timur,88,2280,3.86
+Rice,Kalimantan Barat,95,2280,4.17
+Rice,Kalimantan Selatan,83,2280,3.64
+Rice,Kalimantan Tengah,103,2280,4.52
+Rice,Kalimantan Timur,84,2280,3.68
+Rice,Kalimantan Utara,106,2280,4.65
+Rice,Gorontalo,77,2280,3.38
+Rice,Sulawesi Selatan,87,2280,3.82
+Rice,Sulawesi Tenggara,80,2280,3.51
+Rice,Sulawesi Tengah,89,2280,3.9
+Rice,Sulawesi Utara,91,2280,3.99
+Rice,Sulawesi Barat,79,2280,3.46
+Rice,Maluku,104,2280,4.56
+Rice,Maluku Utara,104,2280,4.56
+Rice,Papua,55,2280,2.41
+Rice,Papua Barat,67,2280,2.94
+Red Chili,Aceh,80,2280,3.51
+Red Chili,Sumatera Utara,73,2280,3.2
+Red Chili,Sumatera Barat,95,2280,4.17
+Red Chili,Riau,84,2280,3.68
+Red Chili,Kepulauan Riau,89,2280,3.9
+Red Chili,Jambi,94,2280,4.12
+Red Chili,Bengkulu,92,2280,4.04
+Red Chili,Sumatera Selatan,93,2280,4.08
+Red Chili,Kepulauan Bangka Belitung,90,2280,3.95
+Red Chili,Lampung,81,2280,3.55
+Red Chili,Banten,83,2280,3.64
+Red Chili,Jawa Barat,78,2280,3.42
+Red Chili,DKI Jakarta,92,2280,4.04
+Red Chili,Jawa Tengah,52,2280,2.28
+Red Chili,DI Yogyakarta,77,2280,3.38
+Red Chili,Jawa Timur,70,2280,3.07
+Red Chili,Bali,91,2280,3.99
+Red Chili,Nusa Tenggara Barat,83,2280,3.64
+Red Chili,Nusa Tenggara Timur,88,2280,3.86
+Red Chili,Kalimantan Barat,95,2280,4.17
+Red Chili,Kalimantan Selatan,83,2280,3.64
+Red Chili,Kalimantan Tengah,103,2280,4.52
+Red Chili,Kalimantan Timur,84,2280,3.68
+Red Chili,Kalimantan Utara,106,2280,4.65
+Red Chili,Gorontalo,77,2280,3.38
+Red Chili,Sulawesi Selatan,87,2280,3.82
+Red Chili,Sulawesi Tenggara,80,2280,3.51
+Red Chili,Sulawesi Tengah,89,2280,3.9
+Red Chili,Sulawesi Utara,91,2280,3.99
+Red Chili,Sulawesi Barat,79,2280,3.46
+Red Chili,Maluku,104,2280,4.56
+Red Chili,Maluku Utara,104,2280,4.56
+Red Chili,Papua,56,2280,2.46
+Red Chili,Papua Barat,67,2280,2.94
+Bird's Eye Chili,Aceh,80,2280,3.51
+Bird's Eye Chili,Sumatera Utara,73,2280,3.2
+Bird's Eye Chili,Sumatera Barat,95,2280,4.17
+Bird's Eye Chili,Riau,84,2280,3.68
+Bird's Eye Chili,Kepulauan Riau,89,2280,3.9
+Bird's Eye Chili,Jambi,94,2280,4.12
+Bird's Eye Chili,Bengkulu,92,2280,4.04
+Bird's Eye Chili,Sumatera Selatan,93,2280,4.08
+Bird's Eye Chili,Kepulauan Bangka Belitung,90,2280,3.95
+Bird's Eye Chili,Lampung,81,2280,3.55
+Bird's Eye Chili,Banten,83,2280,3.64
+Bird's Eye Chili,Jawa Barat,78,2280,3.42
+Bird's Eye Chili,DKI Jakarta,92,2280,4.04
+Bird's Eye Chili,Jawa Tengah,52,2280,2.28
+Bird's Eye Chili,DI Yogyakarta,77,2280,3.38
+Bird's Eye Chili,Jawa Timur,70,2280,3.07
+Bird's Eye Chili,Bali,91,2280,3.99
+Bird's Eye Chili,Nusa Tenggara Barat,83,2280,3.64
+Bird's Eye Chili,Nusa Tenggara Timur,88,2280,3.86
+Bird's Eye Chili,Kalimantan Barat,95,2280,4.17
+Bird's Eye Chili,Kalimantan Selatan,83,2280,3.64
+Bird's Eye Chili,Kalimantan Tengah,103,2280,4.52
+Bird's Eye Chili,Kalimantan Timur,84,2280,3.68
+Bird's Eye Chili,Kalimantan Utara,106,2280,4.65
+Bird's Eye Chili,Gorontalo,77,2280,3.38
+Bird's Eye Chili,Sulawesi Selatan,87,2280,3.82
+Bird's Eye Chili,Sulawesi Tenggara,80,2280,3.51
+Bird's Eye Chili,Sulawesi Tengah,89,2280,3.9
+Bird's Eye Chili,Sulawesi Utara,91,2280,3.99
+Bird's Eye Chili,Sulawesi Barat,79,2280,3.46
+Bird's Eye Chili,Maluku,104,2280,4.56
+Bird's Eye Chili,Maluku Utara,104,2280,4.56
+Bird's Eye Chili,Papua,56,2280,2.46
+Bird's Eye Chili,Papua Barat,67,2280,2.94
+Chicken Meat,Aceh,80,2279,3.51
+Chicken Meat,Sumatera Utara,73,2279,3.2
+Chicken Meat,Sumatera Barat,95,2279,4.17
+Chicken Meat,Riau,84,2279,3.69
+Chicken Meat,Kepulauan Riau,89,2279,3.91
+Chicken Meat,Jambi,94,2279,4.12
+Chicken Meat,Bengkulu,92,2279,4.04
+Chicken Meat,Sumatera Selatan,93,2279,4.08
+Chicken Meat,Kepulauan Bangka Belitung,90,2279,3.95
+Chicken Meat,Lampung,81,2279,3.55
+Chicken Meat,Banten,83,2279,3.64
+Chicken Meat,Jawa Barat,77,2279,3.38
+Chicken Meat,DKI Jakarta,92,2279,4.04
+Chicken Meat,Jawa Tengah,52,2279,2.28
+Chicken Meat,DI Yogyakarta,77,2279,3.38
+Chicken Meat,Jawa Timur,70,2279,3.07
+Chicken Meat,Bali,91,2279,3.99
+Chicken Meat,Nusa Tenggara Barat,83,2279,3.64
+Chicken Meat,Nusa Tenggara Timur,88,2279,3.86
+Chicken Meat,Kalimantan Barat,95,2279,4.17
+Chicken Meat,Kalimantan Selatan,83,2279,3.64
+Chicken Meat,Kalimantan Tengah,103,2279,4.52
+Chicken Meat,Kalimantan Timur,84,2279,3.69
+Chicken Meat,Kalimantan Utara,106,2279,4.65
+Chicken Meat,Gorontalo,77,2279,3.38
+Chicken Meat,Sulawesi Selatan,87,2279,3.82
+Chicken Meat,Sulawesi Tenggara,80,2279,3.51
+Chicken Meat,Sulawesi Tengah,89,2279,3.91
+Chicken Meat,Sulawesi Utara,91,2279,3.99
+Chicken Meat,Sulawesi Barat,79,2279,3.47
+Chicken Meat,Maluku,104,2279,4.56
+Chicken Meat,Maluku Utara,108,2279,4.74
+Chicken Meat,Papua,55,2279,2.41
+Chicken Meat,Papua Barat,67,2279,2.94
+Beef,Aceh,80,2280,3.51
+Beef,Sumatera Utara,73,2280,3.2
+Beef,Sumatera Barat,95,2280,4.17
+Beef,Riau,84,2280,3.68
+Beef,Kepulauan Riau,89,2280,3.9
+Beef,Jambi,94,2280,4.12
+Beef,Bengkulu,92,2280,4.04
+Beef,Sumatera Selatan,93,2280,4.08
+Beef,Kepulauan Bangka Belitung,90,2280,3.95
+Beef,Lampung,81,2280,3.55
+Beef,Banten,83,2280,3.64
+Beef,Jawa Barat,78,2280,3.42
+Beef,DKI Jakarta,92,2280,4.04
+Beef,Jawa Tengah,52,2280,2.28
+Beef,DI Yogyakarta,77,2280,3.38
+Beef,Jawa Timur,70,2280,3.07
+Beef,Bali,91,2280,3.99
+Beef,Nusa Tenggara Barat,83,2280,3.64
+Beef,Nusa Tenggara Timur,88,2280,3.86
+Beef,Kalimantan Barat,95,2280,4.17
+Beef,Kalimantan Selatan,83,2280,3.64
+Beef,Kalimantan Tengah,103,2280,4.52
+Beef,Kalimantan Timur,84,2280,3.68
+Beef,Kalimantan Utara,106,2280,4.65
+Beef,Gorontalo,77,2280,3.38
+Beef,Sulawesi Selatan,87,2280,3.82
+Beef,Sulawesi Tenggara,80,2280,3.51
+Beef,Sulawesi Tengah,89,2280,3.9
+Beef,Sulawesi Utara,91,2280,3.99
+Beef,Sulawesi Barat,81,2280,3.55
+Beef,Maluku,104,2280,4.56
+Beef,Maluku Utara,110,2280,4.82
+Beef,Papua,55,2280,2.41
+Beef,Papua Barat,69,2280,3.03
+Granulated Sugar,Aceh,80,2280,3.51
+Granulated Sugar,Sumatera Utara,73,2280,3.2
+Granulated Sugar,Sumatera Barat,95,2280,4.17
+Granulated Sugar,Riau,84,2280,3.68
+Granulated Sugar,Kepulauan Riau,89,2280,3.9
+Granulated Sugar,Jambi,94,2280,4.12
+Granulated Sugar,Bengkulu,92,2280,4.04
+Granulated Sugar,Sumatera Selatan,93,2280,4.08
+Granulated Sugar,Kepulauan Bangka Belitung,90,2280,3.95
+Granulated Sugar,Lampung,81,2280,3.55
+Granulated Sugar,Banten,83,2280,3.64
+Granulated Sugar,Jawa Barat,78,2280,3.42
+Granulated Sugar,DKI Jakarta,92,2280,4.04
+Granulated Sugar,Jawa Tengah,52,2280,2.28
+Granulated Sugar,DI Yogyakarta,77,2280,3.38
+Granulated Sugar,Jawa Timur,70,2280,3.07
+Granulated Sugar,Bali,91,2280,3.99
+Granulated Sugar,Nusa Tenggara Barat,83,2280,3.64
+Granulated Sugar,Nusa Tenggara Timur,88,2280,3.86
+Granulated Sugar,Kalimantan Barat,95,2280,4.17
+Granulated Sugar,Kalimantan Selatan,83,2280,3.64
+Granulated Sugar,Kalimantan Tengah,103,2280,4.52
+Granulated Sugar,Kalimantan Timur,84,2280,3.68
+Granulated Sugar,Kalimantan Utara,106,2280,4.65
+Granulated Sugar,Gorontalo,77,2280,3.38
+Granulated Sugar,Sulawesi Selatan,87,2280,3.82
+Granulated Sugar,Sulawesi Tenggara,80,2280,3.51
+Granulated Sugar,Sulawesi Tengah,89,2280,3.9
+Granulated Sugar,Sulawesi Utara,91,2280,3.99
+Granulated Sugar,Sulawesi Barat,80,2280,3.51
+Granulated Sugar,Maluku,104,2280,4.56
+Granulated Sugar,Maluku Utara,104,2280,4.56
+Granulated Sugar,Papua,56,2280,2.46
+Granulated Sugar,Papua Barat,67,2280,2.94
+Cooking Oil,Aceh,80,2280,3.51
+Cooking Oil,Sumatera Utara,73,2280,3.2
+Cooking Oil,Sumatera Barat,95,2280,4.17
+Cooking Oil,Riau,84,2280,3.68
+Cooking Oil,Kepulauan Riau,89,2280,3.9
+Cooking Oil,Jambi,94,2280,4.12
+Cooking Oil,Bengkulu,100,2280,4.39
+Cooking Oil,Sumatera Selatan,93,2280,4.08
+Cooking Oil,Kepulauan Bangka Belitung,90,2280,3.95
+Cooking Oil,Lampung,81,2280,3.55
+Cooking Oil,Banten,83,2280,3.64
+Cooking Oil,Jawa Barat,78,2280,3.42
+Cooking Oil,DKI Jakarta,92,2280,4.04
+Cooking Oil,Jawa Tengah,52,2280,2.28
+Cooking Oil,DI Yogyakarta,77,2280,3.38
+Cooking Oil,Jawa Timur,70,2280,3.07
+Cooking Oil,Bali,91,2280,3.99
+Cooking Oil,Nusa Tenggara Barat,83,2280,3.64
+Cooking Oil,Nusa Tenggara Timur,88,2280,3.86
+Cooking Oil,Kalimantan Barat,95,2280,4.17
+Cooking Oil,Kalimantan Selatan,83,2280,3.64
+Cooking Oil,Kalimantan Tengah,103,2280,4.52
+Cooking Oil,Kalimantan Timur,84,2280,3.68
+Cooking Oil,Kalimantan Utara,106,2280,4.65
+Cooking Oil,Gorontalo,77,2280,3.38
+Cooking Oil,Sulawesi Selatan,87,2280,3.82
+Cooking Oil,Sulawesi Tenggara,80,2280,3.51
+Cooking Oil,Sulawesi Tengah,89,2280,3.9
+Cooking Oil,Sulawesi Utara,91,2280,3.99
+Cooking Oil,Sulawesi Barat,79,2280,3.46
+Cooking Oil,Maluku,104,2280,4.56
+Cooking Oil,Maluku Utara,104,2280,4.56
+Cooking Oil,Papua,56,2280,2.46
+Cooking Oil,Papua Barat,67,2280,2.94
+Chicken Eggs,Aceh,80,2280,3.51
+Chicken Eggs,Sumatera Utara,73,2280,3.2
+Chicken Eggs,Sumatera Barat,95,2280,4.17
+Chicken Eggs,Riau,84,2280,3.68
+Chicken Eggs,Kepulauan Riau,89,2280,3.9
+Chicken Eggs,Jambi,94,2280,4.12
+Chicken Eggs,Bengkulu,92,2280,4.04
+Chicken Eggs,Sumatera Selatan,93,2280,4.08
+Chicken Eggs,Kepulauan Bangka Belitung,90,2280,3.95
+Chicken Eggs,Lampung,81,2280,3.55
+Chicken Eggs,Banten,83,2280,3.64
+Chicken Eggs,Jawa Barat,78,2280,3.42
+Chicken Eggs,DKI Jakarta,92,2280,4.04
+Chicken Eggs,Jawa Tengah,52,2280,2.28
+Chicken Eggs,DI Yogyakarta,77,2280,3.38
+Chicken Eggs,Jawa Timur,70,2280,3.07
+Chicken Eggs,Bali,91,2280,3.99
+Chicken Eggs,Nusa Tenggara Barat,83,2280,3.64
+Chicken Eggs,Nusa Tenggara Timur,88,2280,3.86
+Chicken Eggs,Kalimantan Barat,95,2280,4.17
+Chicken Eggs,Kalimantan Selatan,83,2280,3.64
+Chicken Eggs,Kalimantan Tengah,103,2280,4.52
+Chicken Eggs,Kalimantan Timur,84,2280,3.68
+Chicken Eggs,Kalimantan Utara,106,2280,4.65
+Chicken Eggs,Gorontalo,77,2280,3.38
+Chicken Eggs,Sulawesi Selatan,87,2280,3.82
+Chicken Eggs,Sulawesi Tenggara,80,2280,3.51
+Chicken Eggs,Sulawesi Tengah,89,2280,3.9
+Chicken Eggs,Sulawesi Utara,91,2280,3.99
+Chicken Eggs,Sulawesi Barat,79,2280,3.46
+Chicken Eggs,Maluku,104,2280,4.56
+Chicken Eggs,Maluku Utara,104,2280,4.56
+Chicken Eggs,Papua,56,2280,2.46
+Chicken Eggs,Papua Barat,67,2280,2.94

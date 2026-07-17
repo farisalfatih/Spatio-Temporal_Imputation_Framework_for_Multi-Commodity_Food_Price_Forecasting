@@ -1,0 +1,51 @@
+RMSE,MAE,MAPE,R2,Model,Commodity
+773.08,556.44,1.21,0.9785,XGBoost,Shallot
+595.38,428.31,0.93,0.9868,LSTM,Shallot
+461.13,316.83,0.69,0.9921,BiLSTM-Attention,Shallot
+434.69,294.49,0.64,0.993,GRU,Shallot
+481.63,337.35,0.73,0.9914,LSTM-AE Ensemble,Shallot
+290.48,183.63,0.43,0.9876,XGBoost,Garlic
+243.97,151.4,0.36,0.9913,LSTM,Garlic
+178.32,108.45,0.26,0.9954,BiLSTM-Attention,Garlic
+182.58,113.87,0.27,0.9951,GRU,Garlic
+178.97,112.63,0.27,0.9953,LSTM-AE Ensemble,Garlic
+20.97,15.92,0.1,0.995,XGBoost,Rice
+44.94,38.98,0.25,0.9772,LSTM,Rice
+123.4,105.79,0.68,0.8277,BiLSTM-Attention,Rice
+36.36,29.97,0.19,0.985,GRU,Rice
+38.14,32.15,0.21,0.9835,LSTM-AE Ensemble,Rice
+2307.63,1490.34,2.8,0.9301,XGBoost,Red Chili
+1187.1,671.7,1.27,0.9808,LSTM,Red Chili
+1276.71,796.01,1.53,0.9777,BiLSTM-Attention,Red Chili
+1138.78,649.09,1.24,0.9823,GRU,Red Chili
+1135.94,628.02,1.18,0.9824,LSTM-AE Ensemble,Red Chili
+2162.82,1462.95,2.36,0.965,XGBoost,Bird's Eye Chili
+1333.98,856.87,1.41,0.9863,LSTM,Bird's Eye Chili
+1478.75,963.57,1.56,0.9831,BiLSTM-Attention,Bird's Eye Chili
+1248.92,739.15,1.2,0.988,GRU,Bird's Eye Chili
+1245.7,748.53,1.22,0.988,LSTM-AE Ensemble,Bird's Eye Chili
+375.93,274.38,0.71,0.9689,XGBoost,Chicken Meat
+297.63,199.82,0.51,0.9808,LSTM,Chicken Meat
+312.7,206.3,0.53,0.9788,BiLSTM-Attention,Chicken Meat
+246.95,164.08,0.42,0.9868,GRU,Chicken Meat
+325.69,225.94,0.58,0.977,LSTM-AE Ensemble,Chicken Meat
+480.77,256.27,0.18,0.9809,XGBoost,Beef
+2170.76,1325.22,0.93,0.6215,LSTM,Beef
+3126.17,2058.53,1.44,0.2149,BiLSTM-Attention,Beef
+1589.44,959.92,0.67,0.7971,GRU,Beef
+1506.73,910.23,0.64,0.8176,LSTM-AE Ensemble,Beef
+52.96,23.19,0.12,0.9716,XGBoost,Granulated Sugar
+101.09,77.43,0.4,0.8965,LSTM,Granulated Sugar
+98.73,80.47,0.42,0.9013,BiLSTM-Attention,Granulated Sugar
+88.34,63.78,0.33,0.921,GRU,Granulated Sugar
+73.84,53.32,0.28,0.9448,LSTM-AE Ensemble,Granulated Sugar
+81.95,43.15,0.21,0.9878,XGBoost,Cooking Oil
+47.55,37.43,0.18,0.9959,LSTM,Cooking Oil
+41.84,34.8,0.16,0.9969,BiLSTM-Attention,Cooking Oil
+34.35,22.39,0.1,0.9979,GRU,Cooking Oil
+53.19,32.77,0.15,0.9949,LSTM-AE Ensemble,Cooking Oil
+144.22,107.75,0.35,0.9837,XGBoost,Chicken Eggs
+124.0,88.26,0.28,0.9881,LSTM,Chicken Eggs
+107.75,73.15,0.23,0.991,BiLSTM-Attention,Chicken Eggs
+112.23,78.99,0.25,0.9903,GRU,Chicken Eggs
+104.68,71.25,0.23,0.9915,LSTM-AE Ensemble,Chicken Eggs

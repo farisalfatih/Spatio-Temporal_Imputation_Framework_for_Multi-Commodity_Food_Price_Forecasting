@@ -1,0 +1,181 @@
+Commodity,Feature,Mean_SHAP
+Rice,lag_1,974.2861
+Rice,lag_2,191.0049
+Rice,lag_3,73.0198
+Rice,lag_4,21.742
+Rice,lag_5,211.5672
+Rice,lag_6,78.3793
+Rice,lag_7,224.7136
+Rice,rm_3,1047.2295
+Rice,rs_3,0.9856
+Rice,rm_7,175.9352
+Rice,rs_7,0.7689
+Rice,rm_14,79.5163
+Rice,rs_14,1.6893
+Rice,rm_30,10.1598
+Rice,rs_30,12.025
+Rice,dow,0.4379
+Rice,month,2.0159
+Rice,doy,8.5589
+Red Chili,lag_1,943.9259
+Red Chili,lag_2,238.2508
+Red Chili,lag_3,97.6336
+Red Chili,lag_4,89.0919
+Red Chili,lag_5,151.4452
+Red Chili,lag_6,107.2523
+Red Chili,lag_7,54.9353
+Red Chili,rm_3,8200.139
+Red Chili,rs_3,121.9713
+Red Chili,rm_7,167.7046
+Red Chili,rs_7,92.1107
+Red Chili,rm_14,133.554
+Red Chili,rs_14,41.0761
+Red Chili,rm_30,71.6644
+Red Chili,rs_30,68.0423
+Red Chili,dow,65.9741
+Red Chili,month,39.4571
+Red Chili,doy,73.4878
+Chicken Eggs,lag_1,1540.4735
+Chicken Eggs,lag_2,189.7967
+Chicken Eggs,lag_3,13.0958
+Chicken Eggs,lag_4,3.2663
+Chicken Eggs,lag_5,9.8063
+Chicken Eggs,lag_6,11.1204
+Chicken Eggs,lag_7,19.8434
+Chicken Eggs,rm_3,2117.339
+Chicken Eggs,rs_3,9.5778
+Chicken Eggs,rm_7,34.4646
+Chicken Eggs,rs_7,11.5315
+Chicken Eggs,rm_14,10.095
+Chicken Eggs,rs_14,6.3159
+Chicken Eggs,rm_30,22.6489
+Chicken Eggs,rs_30,17.9723
+Chicken Eggs,dow,3.3195
+Chicken Eggs,month,5.368
+Chicken Eggs,doy,17.69
+Shallot,lag_1,3237.4644
+Shallot,lag_2,437.4966
+Shallot,lag_3,34.7115
+Shallot,lag_4,28.9024
+Shallot,lag_5,27.6255
+Shallot,lag_6,57.458
+Shallot,lag_7,83.7992
+Shallot,rm_3,6370.0913
+Shallot,rs_3,65.1326
+Shallot,rm_7,159.7058
+Shallot,rs_7,25.0742
+Shallot,rm_14,21.9563
+Shallot,rs_14,59.2088
+Shallot,rm_30,158.4648
+Shallot,rs_30,105.5103
+Shallot,dow,19.9719
+Shallot,month,11.5619
+Shallot,doy,240.7634
+Garlic,lag_1,2295.7646
+Garlic,lag_2,629.4336
+Garlic,lag_3,41.0705
+Garlic,lag_4,12.1992
+Garlic,lag_5,10.8808
+Garlic,lag_6,15.6374
+Garlic,lag_7,29.5889
+Garlic,rm_3,5913.599
+Garlic,rs_3,70.4318
+Garlic,rm_7,93.0235
+Garlic,rs_7,28.5549
+Garlic,rm_14,22.4302
+Garlic,rs_14,11.2088
+Garlic,rm_30,63.7637
+Garlic,rs_30,27.3931
+Garlic,dow,4.4764
+Garlic,month,22.0611
+Garlic,doy,58.2038
+Bird's Eye Chili,lag_1,3114.831
+Bird's Eye Chili,lag_2,413.005
+Bird's Eye Chili,lag_3,47.3749
+Bird's Eye Chili,lag_4,61.7236
+Bird's Eye Chili,lag_5,140.13
+Bird's Eye Chili,lag_6,175.5991
+Bird's Eye Chili,lag_7,111.5629
+Bird's Eye Chili,rm_3,8792.59
+Bird's Eye Chili,rs_3,100.6955
+Bird's Eye Chili,rm_7,145.31
+Bird's Eye Chili,rs_7,100.1931
+Bird's Eye Chili,rm_14,27.721
+Bird's Eye Chili,rs_14,75.3543
+Bird's Eye Chili,rm_30,126.9068
+Bird's Eye Chili,rs_30,126.4524
+Bird's Eye Chili,dow,52.5725
+Bird's Eye Chili,month,70.616
+Bird's Eye Chili,doy,89.5475
+Chicken Meat,lag_1,291.1163
+Chicken Meat,lag_2,82.2909
+Chicken Meat,lag_3,21.2944
+Chicken Meat,lag_4,47.6399
+Chicken Meat,lag_5,86.7562
+Chicken Meat,lag_6,48.1523
+Chicken Meat,lag_7,24.795
+Chicken Meat,rm_3,2223.6162
+Chicken Meat,rs_3,21.3049
+Chicken Meat,rm_7,41.9168
+Chicken Meat,rs_7,20.4918
+Chicken Meat,rm_14,16.166
+Chicken Meat,rs_14,14.7148
+Chicken Meat,rm_30,14.1104
+Chicken Meat,rs_30,21.044
+Chicken Meat,dow,8.5115
+Chicken Meat,month,14.1069
+Chicken Meat,doy,50.0173
+Beef,lag_1,1601.0784
+Beef,lag_2,352.5339
+Beef,lag_3,22.8557
+Beef,lag_4,11.5969
+Beef,lag_5,7.9572
+Beef,lag_6,6.1331
+Beef,lag_7,24.42
+Beef,rm_3,8877.006
+Beef,rs_3,30.7909
+Beef,rm_7,138.5986
+Beef,rs_7,37.6358
+Beef,rm_14,169.803
+Beef,rs_14,16.4223
+Beef,rm_30,346.4976
+Beef,rs_30,11.8268
+Beef,dow,2.0803
+Beef,month,9.5743
+Beef,doy,66.8238
+Granulated Sugar,lag_1,2107.8745
+Granulated Sugar,lag_2,201.3504
+Granulated Sugar,lag_3,44.3086
+Granulated Sugar,lag_4,10.2612
+Granulated Sugar,lag_5,2.6666
+Granulated Sugar,lag_6,2.0117
+Granulated Sugar,lag_7,3.334
+Granulated Sugar,rm_3,1315.5996
+Granulated Sugar,rs_3,1.5
+Granulated Sugar,rm_7,20.7006
+Granulated Sugar,rs_7,1.588
+Granulated Sugar,rm_14,0.0968
+Granulated Sugar,rs_14,2.7191
+Granulated Sugar,rm_30,12.0529
+Granulated Sugar,rs_30,6.4011
+Granulated Sugar,dow,0.5619
+Granulated Sugar,month,2.6106
+Granulated Sugar,doy,11.1987
+Cooking Oil,lag_1,1690.2186
+Cooking Oil,lag_2,416.3058
+Cooking Oil,lag_3,816.1394
+Cooking Oil,lag_4,366.1912
+Cooking Oil,lag_5,18.154
+Cooking Oil,lag_6,464.3158
+Cooking Oil,lag_7,54.5389
+Cooking Oil,rm_3,990.8781
+Cooking Oil,rs_3,3.0875
+Cooking Oil,rm_7,40.7806
+Cooking Oil,rs_7,2.9449
+Cooking Oil,rm_14,51.9729
+Cooking Oil,rs_14,19.1353
+Cooking Oil,rm_30,7.4443
+Cooking Oil,rs_30,20.0995
+Cooking Oil,dow,1.958
+Cooking Oil,month,17.5113
+Cooking Oil,doy,107.203

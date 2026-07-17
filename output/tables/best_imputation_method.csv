@@ -1,0 +1,11 @@
+Commodity,Best_Method,Best_Alpha
+Shallot,Temporal KNN,0.7
+Garlic,Temporal KNN,0.3
+Rice,Temporal KNN,0.3
+Red Chili,ST-KNN,0.3
+Bird's Eye Chili,ST-KNN,0.5
+Chicken Meat,ST-KNN,0.3
+Beef,ST-KNN,0.3
+Granulated Sugar,ST-KNN,0.3
+Cooking Oil,ST-KNN,0.3
+Chicken Eggs,Temporal KNN,0.5

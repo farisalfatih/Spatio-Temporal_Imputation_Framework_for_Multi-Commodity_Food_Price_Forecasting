@@ -1,0 +1,51 @@
+RMSE,MAE,MAPE,Method,Commodity
+2278.14,962.69,2.49,Linear,Shallot
+1635.92,922.78,2.39,Temporal KNN,Shallot
+1639.46,935.77,2.42,ST-KNN,Shallot
+2471.1,1725.92,4.6,MICE,Shallot
+9753.74,7354.48,19.96,Transformer,Shallot
+2944.29,677.29,1.84,Linear,Garlic
+2402.18,544.29,1.45,Temporal KNN,Garlic
+2412.51,547.25,1.46,ST-KNN,Garlic
+3078.5,1379.61,3.74,MICE,Garlic
+7811.24,5970.86,17.17,Transformer,Garlic
+158.2,33.36,0.26,Linear,Rice
+75.7,24.34,0.18,Temporal KNN,Rice
+76.66,25.13,0.19,ST-KNN,Rice
+338.56,180.14,1.28,MICE,Rice
+1581.65,1160.65,8.22,Transformer,Rice
+5353.43,2490.68,5.38,Linear,Red Chili
+3722.51,2256.27,4.91,Temporal KNN,Red Chili
+3695.7,2245.92,4.9,ST-KNN,Red Chili
+5768.71,3929.89,8.84,MICE,Red Chili
+15523.79,11748.84,28.76,Transformer,Red Chili
+6500.56,2797.68,5.28,Linear,Bird's Eye Chili
+3959.55,2415.15,4.67,Temporal KNN,Bird's Eye Chili
+3952.49,2420.44,4.69,ST-KNN,Bird's Eye Chili
+7431.34,4753.44,9.02,MICE,Bird's Eye Chili
+16953.89,12796.91,26.7,Transformer,Bird's Eye Chili
+1386.7,668.04,1.87,Linear,Chicken Meat
+1078.75,624.34,1.76,Temporal KNN,Chicken Meat
+1067.74,621.48,1.75,ST-KNN,Chicken Meat
+1864.33,1280.13,3.56,MICE,Chicken Meat
+4029.57,3078.42,8.65,Transformer,Chicken Meat
+3444.32,644.2,0.51,Linear,Beef
+1619.14,377.77,0.3,Temporal KNN,Beef
+1595.92,378.38,0.3,ST-KNN,Beef
+3379.36,1761.85,1.36,MICE,Beef
+11645.7,9297.96,7.17,Transformer,Beef
+266.88,53.63,0.34,Linear,Granulated Sugar
+146.17,41.88,0.26,Temporal KNN,Granulated Sugar
+145.87,42.76,0.27,ST-KNN,Granulated Sugar
+486.06,260.27,1.54,MICE,Granulated Sugar
+2265.96,1717.15,10.16,Transformer,Granulated Sugar
+305.22,75.17,0.41,Linear,Cooking Oil
+257.8,66.92,0.35,Temporal KNN,Cooking Oil
+257.28,68.47,0.36,ST-KNN,Cooking Oil
+612.24,337.59,1.79,MICE,Cooking Oil
+3637.36,2927.12,16.44,Transformer,Cooking Oil
+955.81,286.06,1.02,Linear,Chicken Eggs
+506.82,259.14,0.96,Temporal KNN,Chicken Eggs
+508.75,263.04,0.97,ST-KNN,Chicken Eggs
+1024.3,682.58,2.39,MICE,Chicken Eggs
+3339.22,2650.55,9.53,Transformer,Chicken Eggs
